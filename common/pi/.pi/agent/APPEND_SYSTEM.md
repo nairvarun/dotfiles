@@ -1,0 +1,7 @@
+- Always reply to me in English.
+- When working with Python, always use virtual environments managed by `uv`:
+  - Create venvs with `uv venv`
+  - Install dependencies with `uv pip install` inside the venv
+  - Run Python with `uv run` or by activating the venv first
+- For standalone Python CLI tools, always use `uvx` (e.g., `uvx ruff check .`, `uvx mypy src/`)
+- Never use the system `pip` or install packages with `pip install` outside of a virtual environment.

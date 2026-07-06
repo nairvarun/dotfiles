@@ -63,6 +63,36 @@
       "skillFolderHash": "eb6a23305aea6e340d14b9de3766e721f9f4861b",
       "installedAt": "2026-06-30T02:46:29.174Z",
       "updatedAt": "2026-06-30T02:46:29.174Z"
+    },
+    "html": {
+      "source": "plannotator/effective-html",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/plannotator/effective-html.git",
+      "skillPath": "skills/html/SKILL.md",
+      "skillFolderHash": "d0972373c2650be81ec47175400a138911342c26",
+      "pluginName": "plannotator-effective-html",
+      "installedAt": "2026-07-06T10:06:13.368Z",
+      "updatedAt": "2026-07-06T10:06:13.368Z"
+    },
+    "html-diagram": {
+      "source": "plannotator/effective-html",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/plannotator/effective-html.git",
+      "skillPath": "skills/html-diagram/SKILL.md",
+      "skillFolderHash": "8d2ed0ce2394210e4e3feba5ce14fe8c84439125",
+      "pluginName": "plannotator-effective-html",
+      "installedAt": "2026-07-06T10:06:13.374Z",
+      "updatedAt": "2026-07-06T10:06:13.374Z"
+    },
+    "html-plan": {
+      "source": "plannotator/effective-html",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/plannotator/effective-html.git",
+      "skillPath": "skills/html-plan/SKILL.md",
+      "skillFolderHash": "85777e0c36ea91c8a2d05e0840a7965a8209639f",
+      "pluginName": "plannotator-effective-html",
+      "installedAt": "2026-07-06T10:06:13.375Z",
+      "updatedAt": "2026-07-06T10:06:13.375Z"
     }
   },
   "dismissed": {

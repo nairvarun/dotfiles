@@ -1,0 +1,15 @@
+{
+  "lastChangelogVersion": "0.80.3",
+  "theme": "catppuccin-mocha",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "deepseek-v4-pro",
+  "defaultThinkingLevel": "high",
+  "quietStartup": true,
+  "enabledModels": [
+    "opencode-go/deepseek-v4-flash",
+    "opencode-go/deepseek-v4-pro",
+    "opencode-go/kimi-k2.7-code",
+    "opencode-go/minimax-m3"
+  ],
+  "hideThinkingBlock": true
+}
