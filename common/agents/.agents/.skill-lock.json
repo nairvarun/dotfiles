@@ -93,6 +93,186 @@
       "pluginName": "plannotator-effective-html",
       "installedAt": "2026-07-06T10:06:13.375Z",
       "updatedAt": "2026-07-06T10:06:13.375Z"
+    },
+    "cmux": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux/SKILL.md",
+      "skillFolderHash": "d7b4a428df22553048a6830f4b5f3733fe1f9393",
+      "installedAt": "2026-07-08T07:46:32.031Z",
+      "updatedAt": "2026-07-08T07:46:32.031Z"
+    },
+    "cmux-architecture": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-architecture/SKILL.md",
+      "skillFolderHash": "570776ddb15b6136840c7020f360b07012121928",
+      "installedAt": "2026-07-08T07:46:32.048Z",
+      "updatedAt": "2026-07-08T07:46:32.048Z"
+    },
+    "cmux-backend": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-backend/SKILL.md",
+      "skillFolderHash": "6071a45ccef934cdcbf5ae275080e2af35f11fe1",
+      "installedAt": "2026-07-08T07:46:32.048Z",
+      "updatedAt": "2026-07-08T07:46:32.048Z"
+    },
+    "cmux-billing": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-billing/SKILL.md",
+      "skillFolderHash": "a9fb3c01a66f0f5e25ae490f18919a1644c3ed0d",
+      "installedAt": "2026-07-08T07:46:32.049Z",
+      "updatedAt": "2026-07-08T07:46:32.049Z"
+    },
+    "cmux-browser": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-browser/SKILL.md",
+      "skillFolderHash": "6d5dfc4de15faae37f932fa71f2bc9943bd2dafe",
+      "installedAt": "2026-07-08T07:46:32.050Z",
+      "updatedAt": "2026-07-08T07:46:32.050Z"
+    },
+    "cmux-custom-sidebar": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-custom-sidebar/SKILL.md",
+      "skillFolderHash": "239b0a9d0443172a16c187acffd7e2325712a345",
+      "installedAt": "2026-07-08T07:46:32.050Z",
+      "updatedAt": "2026-07-08T07:46:32.050Z"
+    },
+    "cmux-customization": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-customization/SKILL.md",
+      "skillFolderHash": "47bb4ea3d247fe634734674ec3d39e1224aed0e1",
+      "installedAt": "2026-07-08T07:46:32.051Z",
+      "updatedAt": "2026-07-08T07:46:32.051Z"
+    },
+    "cmux-debugging": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-debugging/SKILL.md",
+      "skillFolderHash": "4b97c6e32313b8bbd95e7b0cf0bc14e9101f00ef",
+      "installedAt": "2026-07-08T07:46:32.052Z",
+      "updatedAt": "2026-07-08T07:46:32.052Z"
+    },
+    "cmux-dev-workflow": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-dev-workflow/SKILL.md",
+      "skillFolderHash": "3c9270aad6cc70580acfcb88d4a08c40a78e1f37",
+      "installedAt": "2026-07-08T07:46:32.052Z",
+      "updatedAt": "2026-07-08T07:46:32.052Z"
+    },
+    "cmux-diagnostics": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-diagnostics/SKILL.md",
+      "skillFolderHash": "bbcedcd6e38891c7a2c0493e397d2c3ddf3d8633",
+      "installedAt": "2026-07-08T07:46:32.053Z",
+      "updatedAt": "2026-07-08T07:46:32.053Z"
+    },
+    "cmux-ghostty": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-ghostty/SKILL.md",
+      "skillFolderHash": "6a2f01695e9cafe109d2cd15c4469ea78eb23672",
+      "installedAt": "2026-07-08T07:46:32.053Z",
+      "updatedAt": "2026-07-08T07:46:32.053Z"
+    },
+    "cmux-keyboard-shortcuts": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-keyboard-shortcuts/SKILL.md",
+      "skillFolderHash": "2e647bed07b05ac0245997f89e4dfe4d2d8aff99",
+      "installedAt": "2026-07-08T07:46:32.055Z",
+      "updatedAt": "2026-07-08T07:46:32.055Z"
+    },
+    "cmux-localization": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-localization/SKILL.md",
+      "skillFolderHash": "a7979ae578c0ffcf7a555072ab37babd9f9dbfd5",
+      "installedAt": "2026-07-08T07:46:32.055Z",
+      "updatedAt": "2026-07-08T07:46:32.055Z"
+    },
+    "cmux-markdown": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-markdown/SKILL.md",
+      "skillFolderHash": "c6cf70a1ad9f98867a652dc03ded80905c2706c8",
+      "installedAt": "2026-07-08T07:46:32.056Z",
+      "updatedAt": "2026-07-08T07:46:32.056Z"
+    },
+    "cmux-release": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-release/SKILL.md",
+      "skillFolderHash": "3eaeaa560beccc178bbee5ada537b7f5effce62b",
+      "installedAt": "2026-07-08T07:46:32.056Z",
+      "updatedAt": "2026-07-08T07:46:32.056Z"
+    },
+    "cmux-settings": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-settings/SKILL.md",
+      "skillFolderHash": "1c86b1238e081e2598efb96bb7908c9d3c661f41",
+      "installedAt": "2026-07-08T07:46:32.057Z",
+      "updatedAt": "2026-07-08T07:46:32.057Z"
+    },
+    "cmux-shared-behavior": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-shared-behavior/SKILL.md",
+      "skillFolderHash": "cf865dbedab135b999b83fe3bed1138d88f7742c",
+      "installedAt": "2026-07-08T07:46:32.058Z",
+      "updatedAt": "2026-07-08T07:46:32.058Z"
+    },
+    "cmux-socket-policy": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-socket-policy/SKILL.md",
+      "skillFolderHash": "9245dbac11d005e2c5184348f327e4fc583e9523",
+      "installedAt": "2026-07-08T07:46:32.059Z",
+      "updatedAt": "2026-07-08T07:46:32.059Z"
+    },
+    "cmux-testing": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-testing/SKILL.md",
+      "skillFolderHash": "f42058b890c519834ef9b6186e21772dfea94517",
+      "installedAt": "2026-07-08T07:46:32.059Z",
+      "updatedAt": "2026-07-08T07:46:32.059Z"
+    },
+    "cmux-workspace": {
+      "source": "manaflow-ai/cmux",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "skillPath": "skills/cmux-workspace/SKILL.md",
+      "skillFolderHash": "b8a24863c44d8233c1c9ed760fe91876c8265321",
+      "installedAt": "2026-07-08T07:46:32.060Z",
+      "updatedAt": "2026-07-08T07:46:32.060Z"
     }
   },
   "dismissed": {

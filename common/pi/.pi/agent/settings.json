@@ -2,7 +2,7 @@
   "lastChangelogVersion": "0.80.3",
   "theme": "catppuccin-mocha",
   "defaultProvider": "opencode-go",
-  "defaultModel": "deepseek-v4-pro",
+  "defaultModel": "deepseek-v4-flash",
   "defaultThinkingLevel": "high",
   "quietStartup": true,
   "enabledModels": [
