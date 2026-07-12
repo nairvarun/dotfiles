@@ -1,0 +1,40 @@
+#!/bin/bash
+# =============================================================================
+# brew-autoupdate — Daily brew update + upgrade via launchd (4:00 AM)
+# =============================================================================
+#
+# Install the wake-from-sleep schedule (run once):
+#   sudo pmset repeat wake MTWRFSU 03:59:00
+#
+# Uninstall the wake-from-sleep schedule:
+#   sudo pmset repeat cancel
+#
+# Verify current schedules:
+#   pmset -g sched
+#
+# =============================================================================
+
+set -euo pipefail
+
+LOG_DIR="${HOME}/Library/Logs/brew-autoupdate"
+mkdir -p "$LOG_DIR"
+
+LOG_FILE="${LOG_DIR}/$(date '+%Y-%m-%d_%H%M%S').log"
+
+exec >> "$LOG_FILE" 2>&1
+
+echo "=== brew autoupdate started at $(date) ==="
+echo ""
+
+echo "[1/2] brew update"
+/opt/homebrew/bin/brew update
+
+echo ""
+echo "[2/2] brew upgrade"
+/opt/homebrew/bin/brew upgrade --formula
+
+echo ""
+echo "=== brew autoupdate finished at $(date) ==="
+
+# keep only last 30 logs
+find "$LOG_DIR" -name '*.log' -mtime +30 -delete 2>/dev/null || true
