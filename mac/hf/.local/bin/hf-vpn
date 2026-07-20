@@ -2,7 +2,7 @@
 set -euo pipefail
 
 TOTP_BIN="totp"
-PROFILE=~/Documents/hf/dev/hyperface-np-mgmt_VarunNair_hyperface-np-mgmt.ovpn
+PROFILE=~/Documents/wrk/hf/dev/hyperface-np-mgmt_VarunNair_hyperface-np-mgmt.ovpn
 
 if [[ -z "${HF_OVPN_OTP_SECRET:-}" ]]; then
   echo "HF_OVPN_OTP_SECRET is not set" >&2

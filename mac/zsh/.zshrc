@@ -51,3 +51,8 @@ done
 
 # SignalsAI Tracker
 export PATH="/Users/nv/.signals/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/nv/.lmstudio/bin"
+# End of LM Studio CLI section
+

@@ -131,13 +131,13 @@
       "updatedAt": "2026-07-08T07:46:32.049Z"
     },
     "cmux-browser": {
-      "source": "manaflow-ai/cmux",
+      "source": "manaflow-ai/cmux-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
       "skillPath": "skills/cmux-browser/SKILL.md",
-      "skillFolderHash": "6d5dfc4de15faae37f932fa71f2bc9943bd2dafe",
+      "skillFolderHash": "c4309a362a729948e570d53868183d5138c191de38bdba3799749c9005e87bea",
       "installedAt": "2026-07-08T07:46:32.050Z",
-      "updatedAt": "2026-07-08T07:46:32.050Z"
+      "updatedAt": "2026-07-09T06:22:24.112Z"
     },
     "cmux-custom-sidebar": {
       "source": "manaflow-ai/cmux",
@@ -266,13 +266,67 @@
       "updatedAt": "2026-07-08T07:46:32.059Z"
     },
     "cmux-workspace": {
-      "source": "manaflow-ai/cmux",
+      "source": "manaflow-ai/cmux-skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/manaflow-ai/cmux.git",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
       "skillPath": "skills/cmux-workspace/SKILL.md",
-      "skillFolderHash": "b8a24863c44d8233c1c9ed760fe91876c8265321",
+      "skillFolderHash": "dbd883ec4c91bfe6f9116ae1fb5a66105946a1d4d5f312e2356fbcf2d2d46573",
       "installedAt": "2026-07-08T07:46:32.060Z",
-      "updatedAt": "2026-07-08T07:46:32.060Z"
+      "updatedAt": "2026-07-09T06:22:24.129Z"
+    },
+    "cmux-artifact": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-artifact/SKILL.md",
+      "skillFolderHash": "e239eed24af001b0392c7146f0e642a37529cbbb365c59fca850048c228bca45",
+      "installedAt": "2026-07-09T06:15:16.893Z",
+      "updatedAt": "2026-07-09T06:22:24.118Z"
+    },
+    "cmux-cli": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-cli/SKILL.md",
+      "skillFolderHash": "b9c08ff3adcfde9d41a4c92471ca2fd6df91283b2918b115192d48c32e22dc90",
+      "installedAt": "2026-07-09T06:15:16.899Z",
+      "updatedAt": "2026-07-09T06:22:24.120Z"
+    },
+    "cmux-config": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-config/SKILL.md",
+      "skillFolderHash": "09b6e2b8f20ff32972dbed1d500a863d1cf224778a5047a663091ffabac86937",
+      "installedAt": "2026-07-09T06:15:16.900Z",
+      "updatedAt": "2026-07-09T06:22:24.123Z"
+    },
+    "cmux-freestyle": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-freestyle/SKILL.md",
+      "skillFolderHash": "bfa5cfc0edf470d66fea6f82bc84b54fcf2352fb24f4b4598ecc84019eec1e54",
+      "installedAt": "2026-07-09T06:15:16.901Z",
+      "updatedAt": "2026-07-09T06:22:24.124Z"
+    },
+    "cmux-ref": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-ref/SKILL.md",
+      "skillFolderHash": "e11a6f69c3b8564e82519a4770bdc35cb85c0bdc9f291726d7f961b1498061e8",
+      "installedAt": "2026-07-09T06:15:16.902Z",
+      "updatedAt": "2026-07-09T06:22:24.126Z"
+    },
+    "cmux-sidebar-builder": {
+      "source": "manaflow-ai/cmux-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/manaflow-ai/cmux-skills.git",
+      "skillPath": "skills/cmux-sidebar-builder/SKILL.md",
+      "skillFolderHash": "fd448910e7d2cfb67edf9021d905a46fe75fbd8d84ad6ed5e27a55350e2192ca",
+      "installedAt": "2026-07-09T06:15:16.902Z",
+      "updatedAt": "2026-07-09T06:22:24.127Z"
     }
   },
   "dismissed": {
@@ -291,6 +345,7 @@
     "kimi-code-cli",
     "opencode",
     "warp",
-    "zed"
+    "zed",
+    "claude-code"
   ]
 }
