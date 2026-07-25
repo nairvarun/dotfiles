@@ -6,9 +6,13 @@ name = "terminal"
 prefix = "alt+z"
 
 # Agent navigation
-previous_agent = "prefix+shift+a"
-next_agent = "prefix+a"
+previous_agent = "prefix+shift+up"
+next_agent = "prefix+shift+down"
 focus_agent = "prefix+alt+1..9"
+
+# Workspace navigation
+previous_workspace = "prefix+up"
+next_workspace = "prefix+down"
 
 # Split panes
 split_vertical = "prefix+m"           # vertical split (left/right)
@@ -22,6 +26,7 @@ remove_worktree = "prefix+shift+x"    # remove a worktree
 pane_gaps = true
 show_agent_labels_on_pane_borders = true
 prompt_new_tab_name = false
+prompt_new_workspace_name = true
 right_click_passthrough_modifier = "alt"
 
 [worktrees]
