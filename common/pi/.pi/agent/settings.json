@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "0.80.6",
+  "lastChangelogVersion": "0.80.10",
   "theme": "catppuccin-mocha",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4-pro",
@@ -13,4 +13,3 @@
   ],
   "hideThinkingBlock": true
 }
-
