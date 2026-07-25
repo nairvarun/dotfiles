@@ -1,3 +1,21 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "lsp": true,
+  "mcp": {
+    "aws-mcp": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "mcp-proxy-for-aws@latest",
+        "https://aws-mcp.us-east-1.api.aws/mcp",
+        "--metadata",
+        "INSTALL_SOURCE=aws-cli"
+      ]
+    }
+  },
+  "permission": {
+    "external_directory": {
+      "**": "allow"
+    }
+  }
 }
