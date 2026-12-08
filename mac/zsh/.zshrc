@@ -8,6 +8,9 @@ export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 
+#---AWS---------------------------------------------------------
+export AWS_PROFILE="${AWS_PROFILE:-default}"
+
 #---EDITOR------------------------------------------------------
 EDITOR=/opt/homebrew/bin/nvim
 
@@ -49,10 +52,9 @@ for file in /Users/nv/.zshrc.d/init/*; do
 done
 
 
-# SignalsAI Tracker
-export PATH="/Users/nv/.signals/bin:$PATH"
-
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/nv/.lmstudio/bin"
 # End of LM Studio CLI section
 
+# Share Terraform provider downloads across stacks
+export TF_PLUGIN_CACHE_DIR="$HOME/.terraform.d/plugin-cache"
